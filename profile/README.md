@@ -2,35 +2,24 @@
 
 Welcome to Stillriver Software Solutions, where we transform ideas into innovative software solutions.
 
-## About Us
+## About Stillriver
 
-Stillriver Software Solutions is a professional software development company dedicated to delivering high-quality, custom software solutions that meet our clients' unique needs. We combine technical expertise with a deep understanding of business requirements to create software that drives real value.
+Stillriver: Calm waters, deep knowledge.
+
+Stillriver is an organization devoted to sharing knowledge that uplifts the broader community. We believe knowledge is most powerful when it's shared—not stored. Through open dialogue, documentation, mentorship, and storytelling, we aim to make technical insight accessible to all who build, learn, and innovate.
+
+Our focus is on cultivating a culture where ideas flow freely, lessons are exchanged openly, and collective understanding leads to greater progress across the entire technology ecosystem. At Stillriver, we see every interaction as a chance to spread insight, inspire growth, and strengthen the next generation of engineering leaders.
 
 ## Our Focus
 
-### Custom Software Development
-We specialize in building tailored software solutions that address specific business challenges and opportunities.
+### AI Enablement for the Software Development Lifecycle
+We educate teams, organizations, and individuals on integrating AI tools throughout every phase of development—from requirements gathering and design to implementation, testing, and deployment.
 
-### Technology Excellence
-We leverage modern technologies and best practices to ensure our solutions are scalable, maintainable, and future-proof.
+### Hands-On Training & Mentorship
+Through practical workshops, real-world case studies, and direct mentorship, we help engineering teams build confidence and competence with AI-assisted development.
 
-### Client Partnership
-We believe in working closely with our clients throughout the development process, ensuring their vision is realized effectively.
-
-## Our Approach
-
-- **Collaborative Development**: We work hand-in-hand with our clients to understand their needs deeply
-- **Agile Methodology**: We use iterative development to deliver value quickly and adapt to changing requirements
-- **Quality First**: We prioritize code quality, testing, and documentation to ensure long-term success
-- **Innovation Driven**: We stay current with emerging technologies to provide cutting-edge solutions
-
-## Services
-
-- Custom Application Development
-- Software Architecture & Design
-- System Integration
-- Technical Consulting
-- Maintenance & Support
+### Best Practices & Knowledge Sharing
+We cultivate organizational expertise by documenting proven approaches, sharing lessons learned, and establishing sustainable practices for AI-powered SDLC workflows.
 
 ## Get in Touch
 
